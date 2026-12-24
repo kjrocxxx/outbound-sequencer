@@ -2,7 +2,7 @@
 
 Turns a HubSpot list into careful five-step email sequences.
 
-**Tools:** Murf.ai. Google Apps Script, HubSpot, Gmail, Google Sheets
+**Tools:** Google Apps Script, HubSpot, Gmail, Google Sheets
 
 ## The problem
 
